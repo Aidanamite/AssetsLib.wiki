@@ -1,5 +1,5 @@
 Description:
-> Creates a Recipe object. Use for the `RegisterBlacksmithRecipeSet` and `RegisterWitchRecipeSet` methods
+> Creates a Recipe object. Use for the [RegisterBlacksmithRecipeSet](https://github.com/Aidanamite/AssetsLib/wiki/RegisterBlacksmithRecipeSet) and [RegisterWitchRecipeSet](https://github.com/Aidanamite/AssetsLib/wiki/RegisterWitchRecipeSet methods)
       
 Returns: `Recipe`
       
@@ -21,7 +21,7 @@ Arguments:
 Example:
 ```
 var recipe = AssetLib.AssetLibTools.CreateRecipe(
-    ItemManger.GetItemByName(myItem),
+    myItem,
     new List<RecipeIngredient>{
         new RecipeIngredient("White Stone", 2),
         new RecipeIngredient("Hardened Steel", 4),
