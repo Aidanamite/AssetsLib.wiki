@@ -7,9 +7,9 @@ Return Type: `void`
 
 Arguments:` 
 * `string EffectAssetName` The type name of a registered effect
-* `float SpawnChance = 0.2f` The spawn weight of this amulet appearing (from amulet specific spawn rules)
-* `bool IsDroppedByBoss = false` If this value is true then it will spawn by boss amulet specific spawn rules
-* `bool CanRespawnIfLost = false`
+* `float SpawnChance (default: 0.2)` The spawn weight of this amulet appearing (from amulet specific spawn rules)
+* `bool IsDroppedByBoss (default: false)` If this value is true then it will spawn by boss amulet specific spawn rules
+* `bool CanRespawnIfLost (default: false)`
 
 Example:
 ```
