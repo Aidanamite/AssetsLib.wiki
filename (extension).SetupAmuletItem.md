@@ -1,5 +1,7 @@
+Extension of: `AmuletEquipmentMaster`
+
 Description:
-> Use to do the basic configuration of a AmuletEquipmentMaster object. This does not include the configuation done using SetupBasicItem and SetupEquipmentItem
+> Use to do the basic configuration of a AmuletEquipmentMaster object. This does not include the configuation done using [SetupBasicItem](https://github.com/Aidanamite/AssetsLib/wiki/(extension).SetupBasicItem) and [SetupEquipmentItem](https://github.com/Aidanamite/AssetsLib/wiki/(extension).SetupEquipmentItem)
 
 Return Type: `void`
 
