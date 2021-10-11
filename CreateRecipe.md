@@ -1,5 +1,5 @@
 Description:
-> Creates a Recipe object. Use for the [RegisterBlacksmithRecipeSet](https://github.com/Aidanamite/AssetsLib/wiki/RegisterBlacksmithRecipeSet) and [RegisterWitchRecipeSet](https://github.com/Aidanamite/AssetsLib/wiki/RegisterWitchRecipeSet methods)
+> Creates a Recipe object. Use for the [RegisterBlacksmithRecipeSet](https://github.com/Aidanamite/AssetsLib/wiki/RegisterBlacksmithRecipeSet) and [RegisterWitchRecipeSet](https://github.com/Aidanamite/AssetsLib/wiki/RegisterWitchRecipeSet) methods
       
 Returns: `Recipe`
       
