@@ -11,7 +11,6 @@ Arguments:
 * `int height` The height of the image you're loading (in pixels)
             
 Example:
-> The "MyItem.png" refers to an embedded resource under the same name
 ```
 Texture2D image = AssetLib.AssetLibTools.LoadImage("MyItem.png",32,32);
 ```
