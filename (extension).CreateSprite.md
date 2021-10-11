@@ -5,7 +5,7 @@ Description:
 
 Return Type: `Sprite`
 
-Arguments: None
+Arguments: _None_
 
 Example:
 ```
