@@ -1,5 +1,5 @@
 Description:
-> Fetches an image from your mod's embedded resources using its file name.
+> Fetches an image from your mod's embedded resources using its file name. Can be used with [CreateSprite](https://github.com/Aidanamite/AssetsLib/wiki/(extension).CreateSprite) to create a sprite for an item
   
 Returns: `Texture2D`
       
@@ -12,5 +12,5 @@ Arguments:
             
 Example:
 ```
-Texture2D image = AssetLib.AssetLibTools.LoadImage("MyItem.png",32,32);
+Texture2D myItemImage = AssetLib.AssetLibTools.LoadImage("MyItem.png",32,32);
 ```
