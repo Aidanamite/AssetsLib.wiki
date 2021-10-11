@@ -1,3 +1,5 @@
+Extension of: `ItemMaster`
+
 Description:
 > Use to do the basic configuration of a ItemMaster object
 
