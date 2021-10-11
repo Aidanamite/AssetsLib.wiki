@@ -6,7 +6,7 @@ Description:
 Return Type: `void`
 
 Arguments:
-* `[SpawnWeight](https://github.com/Aidanamite/AssetsLib/wiki/SpawnWeight) weightData` This is the data set specificying the new spawn weights for the different contexts
+* `SpawnWeight weightData` This is the data set specificying the new spawn weights for the different contexts. See: [SpawnWeight](https://github.com/Aidanamite/AssetsLib/wiki/SpawnWeight)
 
 Example:
 ```
