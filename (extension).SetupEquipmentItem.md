@@ -1,5 +1,7 @@
+Extension of: `EquipmentItemMaster`
+
 Description:
-> Use to do the basic configuration of a EquipmentItemMaster object. This does not include the configuation done using SetupBasicItem
+> Use to do the basic configuration of a EquipmentItemMaster object. This does not include the configuation done using [SetupBasicItem](https://github.com/Aidanamite/AssetsLib/wiki/(extension).SetupBasicItem)
 
 Return Type: `void`
 
