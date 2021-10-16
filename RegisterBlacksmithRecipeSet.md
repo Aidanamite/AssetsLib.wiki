@@ -11,5 +11,5 @@ Arguments:
 Example:
 > the 'recipe_1' and 'recipe_2' are variables each containing a Recipe object
 ```
-AssetLib.AssetLibTools.RegisterBlacksmithRecipeSet("MyItem", recipe_1, recipe_2);
+AssetLib.AssetLibTools.RegisterBlacksmithRecipeSet(RecipeIds.Blacksmith.ShortSwords, recipe_1, recipe_2);
 ```
