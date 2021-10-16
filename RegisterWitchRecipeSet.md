@@ -4,12 +4,12 @@ Description:
 Returns: `void`
       
 Arguments:
-* `string Id` The recipe set id name. Unused as far as I can tell but probably best to keep it unique
+* `string Id` The recipe set id name. See: [RecipeIds](https://github.com/Aidanamite/AssetsLib/wiki/RecipeIds)
             
 * `Recipe... Recipes` The one or more 'Recipe' objects in this recipe set
       
 Example:
 > the 'recipe_1' and 'recipe_2' are variables each containing a Recipe object
 ```
-AssetLib.AssetLibTools.RegisterWitchRecipeSet("MyItem", recipe_1, recipe_2);
+AssetLib.AssetLibTools.RegisterWitchRecipeSet(RecipeIds.Witch.Potions, recipe_1, recipe_2);
 ```
