@@ -13,8 +13,12 @@ Arguments:
 * `int MeleeDamage (default: 0)` Amount to increase player melee damage
             
 * `int RangedDamage (default: 0)` Amount to increase player ranged damage
+
+* `Action<StatsModificator, int> PlusLevelModifier (default: null)` A method that modifies the provided `StatsModificator` for the provided plus level. By default the game makes no changes to the item's `StatsModificator` to adapt it for other plus levels
       
 Example:
 ```
-var stats = AssetLib.AssetLibTools.CreateStatModifier(Defence: 5, MeleeDamage: 1000);
+var stats = AssetLib.AssetLibTools.CreateStatModifier(Defence: 5, MeleeDamage: 1000, PlusLevelModifier: (modifier,plus) => {
+    modifier.strength += 200 * plus;
+});
 ```
